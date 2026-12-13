@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-12",
+  "films": [
+    {
+      "id": "kodak-trix-320",
+      "name": "Kodak Professional Tri-X 320 (320TXP)",
+      "manufacturer": "Kodak",
+      "type": "bw",
+      "iso": 320,
+      "formats": ["4x5", "8x10"],
+      "datasheet": {
+        "code": "F-4017",
+        "date": "2021-10",
+        "url": "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf"
+      },
+      "notes": "Only Tri-X version sold as sheet film.",
+      "reciprocityModels": [
+        {
+          "id": "kodak-trix-table",
+          "label": "Kodak F-4017 table",
+          "source": "manufacturer",
+          "isDefault": true,
+          "kind": "table",
+          "points": [
+            { "metered": 0.1, "corrected": 0.1, "devAdjustmentPercent": 0 },
+            { "metered": 1, "corrected": 2, "devAdjustmentPercent": -10 },
+            { "metered": 10, "corrected": 50, "devAdjustmentPercent": -20 },
+            { "metered": 100, "corrected": 1200, "devAdjustmentPercent": -30 }
+          ],
+          "validUpTo": 100,
+          "reference": "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf",
+          "notes": "Kodak gives only 1 s, 10 s and 100 s points; values in between are interpolated on a log-log scale. The 0.1 s anchor reflects 'no adjustment' in the table."
+        },
+        {
+          "id": "community-maris-trix320",
+          "label": "Community formula (Photrio, 'Maris')",
+          "source": "community",
+          "isDefault": false,
+          "kind": "power",
+          "scale": 7.5,
+          "exponent": 1.42,
+          "divisor": 10,
+          "appliesAbove": 1,
+          "reference": "https://www.photrio.com/forum/threads/reciprocity-formula-tri-x-320.32142/",
+          "notes": "Tc = (Tm x 7.5)^1.42 / 10. Several users consider Kodak's data old; test for critical work."
+        }
+      ],
+      "developmentReference": {
+        "source": "manufacturer",
+        "reference": "Kodak F-4017, sheet film, 20 °C, large tank, 1-min agitation",
+        "times": [
+          { "developer": "D-76", "minutes": 7.5 },
+          { "developer": "D-76 1+1", "minutes": 11.25 },
+          { "developer": "XTOL", "minutes": 7.5 },
+          { "developer": "XTOL 1+1", "minutes": 10.5 },
+          { "developer": "HC-110 (B)", "minutes": 4.25 },
+          { "developer": "T-MAX RS", "minutes": 3.5 }
+        ]
+      }
+    },
+    {
+      "id": "kodak-trix-400",
+      "name": "Kodak Professional Tri-X 400 (400TX)",
+      "manufacturer": "Kodak",
+      "type": "bw",
+      "iso": 400,
+      "formats": ["135", "120"],
+      "datasheet": {
+        "code": "F-4017",
+        "date": "2021-10",
+        "url": "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf"
+      },
+      "notes": "Not available as sheet film. Kept for future 120 support.",
+      "reciprocityModels": [
+        {
+          "id": "kodak-trix-table",
+          "label": "Kodak F-4017 table",
+          "source": "manufacturer",
+          "isDefault": true,
+          "kind": "table",
+          "points": [
+            { "metered": 0.1, "corrected": 0.1, "devAdjustmentPercent": 0 },
+            { "metered": 1, "corrected": 2, "devAdjustmentPercent": -10 },
+            { "metered": 10, "corrected": 50, "devAdjustmentPercent": -20 },
+            { "metered": 100, "corrected": 1200, "devAdjustmentPercent": -30 }
+          ],
+          "validUpTo": 100,
+          "reference": "https://kodakprofessional.com/sites/default/files/wysiwyg/film/f4017_trix_320400.pdf",
+          "notes": "Same table as 320TXP."
+        }
+      ]
+    },
+    {
+      "id": "ilford-hp5-plus",
+      "name": "Ilford HP5 Plus",
+      "manufacturer": "Ilford (Harman)",
+      "type": "bw",
+      "iso": 400,
+      "formats": ["135", "120", "4x5", "8x10"],
+      "datasheet": {
+        "code": "HP5 Plus technical information",
+        "date": "2018-11",
+        "url": "https://ilfordphoto.com/amfile/file/download/file/1903/product/691"
+      },
+      "notes": "Sheet film available in a wide range of standard sizes.",
+      "reciprocityModels": [
+        {
+          "id": "ilford-hp5-power",
+          "label": "Ilford power formula",
+          "source": "manufacturer",
+          "isDefault": true,
+          "kind": "power",
+          "scale": 1,
+          "exponent": 1.31,
+          "divisor": 1,
+          "appliesAbove": 1,
+          "reference": "https://ilfordphoto.com/amfile/file/download/file/1903/product/691",
+          "notes": "Tc = Tm^1.31. Ilford: no adjustment between 1/10000 and 1/2 s. Below 1 s the formula gives a shorter time, so the app keeps the metered time."
+        }
+      ],
+      "developmentReference": {
+        "source": "manufacturer",
+        "reference": "Ilford datasheet, 35mm/roll times at 20 °C, EI 400 (no separate sheet table)",
+        "times": [
+          { "developer": "ID-11", "minutes": 7.5 },
+          { "developer": "Ilfotec DD-X 1+4", "minutes": 9 },
+          { "developer": "Microphen", "minutes": 6.5 },
+          { "developer": "Kodak HC-110 (B)", "minutes": 5 },
+          { "developer": "Kodak XTOL", "minutes": 8 }
+        ]
+      }
+    },
+    {
+      "id": "kodak-portra-160",
+      "name": "Kodak Professional Portra 160",
+      "manufacturer": "Kodak",
+      "type": "colorNegative",
+      "iso": 160,
+      "formats": ["135", "120", "4x5", "8x10"],
+      "datasheet": {
+        "code": "E-4051",
+        "date": "2025-01",
+        "url": "https://www.kodakprofessional.com/sites/default/files/2025-07/e4051.pdf"
+      },
+      "notes": "Process C-41.",
+      "reciprocityModels": [
+        {
+          "id": "kodak-color-none",
+          "label": "Kodak: no correction up to 1 s",
+          "source": "manufacturer",
+          "isDefault": false,
+          "kind": "none",
+          "validUpTo": 1,
+          "reference": "https://www.kodakprofessional.com/sites/default/files/2025-07/e4051.pdf",
+          "notes": "Kodak: no filter or exposure compensation from 1/10000 to 1 s. Longer: 'make tests under your conditions'."
+        },
+        {
+          "id": "lf-forum-portra-log",
+          "label": "LF forum log curve",
+          "source": "community",
+          "isDefault": true,
+          "kind": "logStops",
+          "a": 0.5167,
+          "b": -0.2,
+          "appliesAbove": 1,
+          "reference": "https://www.largeformatphotography.info/forum/archive/index.php/t-106441.html",
+          "notes": "Extra stops = 0.5167 x ln(Tm) - 0.2. Most cited community curve for Portra 160/400."
+        },
+        {
+          "id": "skokovic-portra160-3x",
+          "label": "EMULSIVE test: 3x metered",
+          "source": "community",
+          "isDefault": false,
+          "kind": "multiplier",
+          "factor": 3,
+          "appliesAbove": 1,
+          "reference": "https://emulsive.org/articles/long-exposure-film-tests-part-three-kodak-professional-ektar-100-portra-160-portra-400-portra-800-and-fujifilm-pro-400h-by-toni-skokovic",
+          "notes": "Single test, 2-10 s metered. Longer exposures shift toward red/magenta."
+        }
+      ],
+      "colorNote": "Long exposures may shift red/magenta (community report). Kodak publishes no CC filtration for long exposures."
+    },
+    {
+      "id": "kodak-portra-400",
+      "name": "Kodak Professional Portra 400",
+      "manufacturer": "Kodak",
+      "type": "colorNegative",
+      "iso": 400,
+      "formats": ["135", "120", "4x5", "8x10"],
+      "datasheet": {
+        "code": "E-4050",
+        "date": "2025-01",
+        "url": "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf"
+      },
+      "notes": "Process C-41.",
+      "reciprocityModels": [
+        {
+          "id": "kodak-color-none",
+          "label": "Kodak: no correction up to 1 s",
+          "source": "manufacturer",
+          "isDefault": false,
+          "kind": "none",
+          "validUpTo": 1,
+          "reference": "https://www.freestylephoto.com/static/pdf/product_pdf/kodak/e4050_Kodak_Portra_400.pdf",
+          "notes": "Kodak: no correction from 1/10000 to 1 s. Longer: 'make tests under your conditions'."
+        },
+        {
+          "id": "lf-forum-portra-log",
+          "label": "LF forum log curve",
+          "source": "community",
+          "isDefault": true,
+          "kind": "logStops",
+          "a": 0.5167,
+          "b": -0.2,
+          "appliesAbove": 1,
+          "reference": "https://www.largeformatphotography.info/forum/archive/index.php/t-106441.html",
+          "notes": "Extra stops = 0.5167 x ln(Tm) - 0.2."
+        },
+        {
+          "id": "skokovic-portra400-2x",
+          "label": "EMULSIVE test: 2x metered",
+          "source": "community",
+          "isDefault": false,
+          "kind": "multiplier",
+          "factor": 2,
+          "appliesAbove": 1,
+          "reference": "https://emulsive.org/articles/long-exposure-film-tests-part-three-kodak-professional-ektar-100-portra-160-portra-400-portra-800-and-fujifilm-pro-400h-by-toni-skokovic",
+          "notes": "Single test, 30-150 s metered. At 5x it shifts to a washed-out teal."
+        }
+      ],
+      "colorNote": "Very long exposures may shift teal/blue (community report)."
+    },
+    {
+      "id": "kodak-ektar-100",
+      "name": "Kodak Professional Ektar 100",
+      "manufacturer": "Kodak",
+      "type": "colorNegative",
+      "iso": 100,
+      "formats": ["135", "120", "4x5", "8x10"],
+      "datasheet": {
+        "code": "E-4046",
+        "date": "2025-01",
+        "url": "https://www.kodakprofessional.com/sites/default/files/2025-07/e4046.pdf"
+      },
+      "notes": "Process C-41.",
+      "reciprocityModels": [
+        {
+          "id": "kodak-color-none",
+          "label": "Kodak: no correction up to 1 s",
+          "source": "manufacturer",
+          "isDefault": false,
+          "kind": "none",
+          "validUpTo": 1,
+          "reference": "https://www.kodakprofessional.com/sites/default/files/2025-07/e4046.pdf",
+          "notes": "Kodak: no correction from 1/10000 to 1 s. Longer: 'make tests under your conditions'."
+        },
+        {
+          "id": "skokovic-ektar-2x",
+          "label": "EMULSIVE test: 2x metered",
+          "source": "community",
+          "isDefault": true,
+          "kind": "multiplier",
+          "factor": 2,
+          "appliesAbove": 1,
+          "reference": "https://emulsive.org/articles/long-exposure-film-tests-part-three-kodak-professional-ektar-100-portra-160-portra-400-portra-800-and-fujifilm-pro-400h-by-toni-skokovic",
+          "notes": "Single test, 2-10 s metered. Little community data for Ektar beyond this; test."
+        }
+      ],
+      "colorNote": "Vivid, saturated; little long-exposure data."
+    }
+  ]
+}

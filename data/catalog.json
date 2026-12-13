@@ -1,0 +1,6812 @@
+{
+ "schemaVersion": 2,
+ "updated": "2026-12-13",
+ "note": "Suggestions only; every field can be edited. Sources in docs/catalogo-autocomplete.md.",
+ "cameras": [
+  {
+   "name": "Leica M6",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M6 TTL",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M3",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M2",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M4",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M4-P",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M7",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica MP",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M-A",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M6 (2022)",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Pentax 67",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Pentax 6x7",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Pentax 67II",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Hasselblad 500C",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 500C/M",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 501C",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 501C/M",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 503CW",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Mamiya RB67",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya 7 II",
+   "format": "120",
+   "system": "mamiya7"
+  },
+  {
+   "name": "Sinar F1",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar F2",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar P",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar P2",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar Norma",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Linhof Master Technika",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Technikardan",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Chamonix 45N-2",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Shen Hao HZX45-IIA",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista 45 DX",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45A",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45AX",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45CF",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Intrepid 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex Speed Graphic",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Ebony RSW45",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Chamonix 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Canham 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Deardorff V8",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wisner Technical 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Chamonix 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Sinar P 8x10",
+   "format": "8x10",
+   "system": "sinar"
+  },
+  {
+   "name": "Intrepid 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 810M",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Leica M5",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M4-2",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica CL",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica M6 TTL 0.85",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Minolta CLE",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Konica Hexar RF",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Voigtländer Bessa R2A",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Voigtländer Bessa R3A",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Voigtländer Bessa R4A",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Voigtländer Bessa R2M",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Zeiss Ikon ZM",
+   "format": "135",
+   "system": "leicaM"
+  },
+  {
+   "name": "Leica IIIf",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Leica IIIg",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Leica IIIc",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Canon P",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Canon 7",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "FED 2",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "FED 3",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Zorki 4",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Zorki 4K",
+   "format": "135",
+   "system": "leicaThread"
+  },
+  {
+   "name": "Leicaflex SL",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R4",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R6",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R6.2",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R7",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R8",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Leica R9",
+   "format": "135",
+   "system": "leicaR"
+  },
+  {
+   "name": "Nikon F",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F2",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F3",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F3HP",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F4",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F5",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F6",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FM",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FM2",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FM2n",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FM3A",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FE",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FE2",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FA",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon FM10",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F100",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikon F80 (N80)",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikkormat FT2",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Nikkormat FT3",
+   "format": "135",
+   "system": "nikonF"
+  },
+  {
+   "name": "Canon AE-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon AE-1 Program",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon A-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon AV-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon AT-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon F-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon New F-1",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon FTb",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon T70",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon T90",
+   "format": "135",
+   "system": "canonFD"
+  },
+  {
+   "name": "Canon EOS-1V",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Canon EOS-1N",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Canon EOS 3",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Canon EOS 5 (A2)",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Canon EOS Elan 7 (30/33)",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Canon EOS 300 (Rebel 2000)",
+   "format": "135",
+   "system": "canonEF"
+  },
+  {
+   "name": "Pentax K1000",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax KX",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax MX",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax ME",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax ME Super",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax Super Program",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax LX",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax MZ-5",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax MZ-S",
+   "format": "135",
+   "system": "pentaxK"
+  },
+  {
+   "name": "Pentax Spotmatic",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Pentax Spotmatic F",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Asahi Pentax S1a",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Praktica MTL 3",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Praktica MTL 5",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Zenit-E",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Zenit 12XP",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Fujica ST801",
+   "format": "135",
+   "system": "m42"
+  },
+  {
+   "name": "Olympus OM-1",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-1n",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-2",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-2n",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-2SP",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-3",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-3Ti",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-4",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM-4Ti",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Olympus OM10",
+   "format": "135",
+   "system": "olympusOM"
+  },
+  {
+   "name": "Minolta SR-T 101",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta SR-T 102",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta XD-7 (XD-11)",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta X-700",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta X-570 (X-500)",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta XG-M",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta XE-7",
+   "format": "135",
+   "system": "minoltaSR"
+  },
+  {
+   "name": "Minolta Maxxum 7 (Dynax 7)",
+   "format": "135",
+   "system": "minoltaA"
+  },
+  {
+   "name": "Minolta Maxxum 9 (Dynax 9)",
+   "format": "135",
+   "system": "minoltaA"
+  },
+  {
+   "name": "Minolta Maxxum 7000",
+   "format": "135",
+   "system": "minoltaA"
+  },
+  {
+   "name": "Contax RTS",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax RTS II",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax RTS III",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax 139 Quartz",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax 167MT",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax ST",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax RX",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax Aria",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Yashica FX-3 Super 2000",
+   "format": "135",
+   "system": "contaxCY"
+  },
+  {
+   "name": "Contax G1",
+   "format": "135",
+   "system": "contaxG"
+  },
+  {
+   "name": "Contax G2",
+   "format": "135",
+   "system": "contaxG"
+  },
+  {
+   "name": "Hasselblad XPan",
+   "format": "135",
+   "system": "xpan"
+  },
+  {
+   "name": "Hasselblad XPan II",
+   "format": "135",
+   "system": "xpan"
+  },
+  {
+   "name": "Fujifilm TX-1",
+   "format": "135",
+   "system": "xpan"
+  },
+  {
+   "name": "Fujifilm TX-2",
+   "format": "135",
+   "system": "xpan"
+  },
+  {
+   "name": "Contax T2",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Contax T3",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Contax T",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Contax TVS",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Ricoh GR1",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Ricoh GR1v",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Ricoh GR1s",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Nikon 35Ti",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Nikon 28Ti",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Minolta TC-1",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Konica Hexar AF",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus mju-II (Stylus Epic)",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus XA",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus XA2",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus Trip 35",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus 35 RC",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rollei 35",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rollei 35 S",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rollei 35 SE",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Yashica Electro 35 GSN",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Yashica T4 (T5)",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Canon Canonet QL17 GIII",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Minolta Hi-Matic 7sII",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm Klasse W",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm Natura Classica",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Leica Minilux",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Pentax 17 (half frame)",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Kodak Ektar H35 (half frame)",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Olympus Pen EE-3 (half frame)",
+   "format": "135",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Hasselblad 500EL/M",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 503CX",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 503CXi",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 553ELX",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 555ELD",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 2000FCW",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 201F",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 203FE",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad 205FCC",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad SWC/M",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Hasselblad 903SWC",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Hasselblad 905SWC",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 2.8F",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 3.5F",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 2.8E",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 2.8GX",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 2.8FX",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleiflex 4.0FW",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleicord V",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Rolleicord Vb",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Yashica Mat-124G",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Yashica Mat-124",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Minolta Autocord",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GW690III",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GSW690III",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GW670III",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GA645",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GA645Zi",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GS645S",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GF670",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GF670W",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujica GW690",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Plaubel Makina 67",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Plaubel Makina W67",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Zeiss Ikon Super Ikonta 532/16",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Holga 120N",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Diana F+",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Lomography Lubitel 166+",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Fujifilm GX617",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Linhof Technorama 617S III",
+   "format": "120",
+   "system": "fixedLens"
+  },
+  {
+   "name": "Pentax 645",
+   "format": "120",
+   "system": "pentax645"
+  },
+  {
+   "name": "Pentax 645N",
+   "format": "120",
+   "system": "pentax645"
+  },
+  {
+   "name": "Pentax 645NII",
+   "format": "120",
+   "system": "pentax645"
+  },
+  {
+   "name": "Mamiya RB67 Pro",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 Pro S",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 Pro SD",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RZ67 Pro",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 Pro II",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 Pro IID",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya M645",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya M645 1000S",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya M645 Super",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645 Pro",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645 Pro TL",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645E",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645AF",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645AFD",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 7",
+   "format": "120",
+   "system": "mamiya7"
+  },
+  {
+   "name": "Mamiya 6",
+   "format": "120",
+   "system": "mamiya6"
+  },
+  {
+   "name": "Mamiya 6 MF",
+   "format": "120",
+   "system": "mamiya6"
+  },
+  {
+   "name": "Mamiya C330 Professional",
+   "format": "120",
+   "system": "mamiyaTLR"
+  },
+  {
+   "name": "Mamiya C330 Professional f",
+   "format": "120",
+   "system": "mamiyaTLR"
+  },
+  {
+   "name": "Mamiya C330 Professional S",
+   "format": "120",
+   "system": "mamiyaTLR"
+  },
+  {
+   "name": "Mamiya C220 Professional f",
+   "format": "120",
+   "system": "mamiyaTLR"
+  },
+  {
+   "name": "Bronica SQ",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ-A",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ-Am",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ-Ai",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ-B",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica ETR",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica ETRS",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica ETRSi",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica GS-1",
+   "format": "120",
+   "system": "bronicaGS"
+  },
+  {
+   "name": "Contax 645",
+   "format": "120",
+   "system": "contax645"
+  },
+  {
+   "name": "Pentacon Six TL",
+   "format": "120",
+   "system": "pentaconSix"
+  },
+  {
+   "name": "Kiev 60",
+   "format": "120",
+   "system": "pentaconSix"
+  },
+  {
+   "name": "Kiev 6C",
+   "format": "120",
+   "system": "pentaconSix"
+  },
+  {
+   "name": "Linhof Technika 70",
+   "format": "120",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Super Technika 23",
+   "format": "120",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Master Technika 3000",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Master Technika Classic",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Super Technika V",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Technika IV",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Technikardan 45S",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Linhof Kardan Master GTL",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Sinar F",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar F3",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar X",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar P3",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar C",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Chamonix 45F-2",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Chamonix 45H-1",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Shen Hao TFC45-IIA",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Shen Hao PTB45",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista 45 SP",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista 45 RF",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista Field 45D",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45AII",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45CX",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45G",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 45GII",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Horseman 45FA",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Horseman 45HD",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Horseman LX",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Tachihara 4x5 Field",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Zone VI Field",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wisner Traditional 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Ebony 45SU",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Ebony SV45TE",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Arca-Swiss F-Line 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Arca-Swiss F-Field",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Cambo SC-2",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Cambo Legend",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Calumet CC-400",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex Crown Graphic",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex Super Graphic",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Busch Pressman D",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Deardorff Special 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Gandolfi Traditional 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Intrepid 4x5 Mk5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Kodak Master View",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Canham DLC45",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Lotus View 4x5",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Walker Titan SF",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex Anniversary Speed Graphic",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Shen Hao 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wisner Technical 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Deardorff 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Ebony 5x7",
+   "format": "5x7",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Deardorff V8 (8x10)",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Chamonix 8x10 F-1",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Shen Hao HZX810",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wisner Traditional 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Ebony 810",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 810MII",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 810G",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Kodak 2D 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Calumet C1 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Calumet 8x10 monorail",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Phillips Compact II 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Canham 8x10 Traditional",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Arca-Swiss F-Line 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Gandolfi Variant 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Zone VI 8x10",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Sinar P2 8x10",
+   "format": "8x10",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar Norma 8x10",
+   "format": "8x10",
+   "system": "sinar"
+  }
+ ],
+ "lenses": [
+  {
+   "name": "Leica Summilux-M 35mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Summicron-M 35mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summarit-M 35mm f/2.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.5
+  },
+  {
+   "name": "Leica Elmarit-M 28mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron-M 28mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Elmar-M 24mm f/3.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 3.8
+  },
+  {
+   "name": "Leica Summilux-M 50mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Summicron-M 50mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summarit-M 50mm f/2.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2.5
+  },
+  {
+   "name": "Leica Noctilux-M 50mm f/0.95",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 0.95
+  },
+  {
+   "name": "Leica Summicron-M 90mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Elmarit-M 90mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summarit-M 75mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron-M 75mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 75,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summarit-M 90mm f/2.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2.5
+  },
+  {
+   "name": "Leica Tele-Elmar-M 135mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 4
+  },
+  {
+   "name": "Leica Elmar-M 135mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 4
+  },
+  {
+   "name": "Leica Apo-Telyt-M 135mm f/3.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.4
+  },
+  {
+   "name": "Voigtländer Nokton 35mm f/1.2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Voigtländer Nokton Classic 35mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Voigtländer Ultron 35mm f/1.7",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Voigtländer Color-Skopar 21mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 4
+  },
+  {
+   "name": "Voigtländer Nokton 50mm f/1.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.5
+  },
+  {
+   "name": "Voigtländer Nokton 40mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Zeiss Biogon ZM 35mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Zeiss Planar ZM 50mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Zeiss Sonnar ZM 50mm f/1.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.5
+  },
+  {
+   "name": "Pentax 67 Fish-eye 35mm f/4.5",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 35,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Pentax 67 45mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 4
+  },
+  {
+   "name": "Pentax 67 55mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 4
+  },
+  {
+   "name": "Pentax 67 55mm f/3.5",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Pentax 67 75mm f/4.5",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Pentax 67 90mm f/2.8",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Pentax 67 105mm f/2.4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 105,
+   "maxAperture": 2.4
+  },
+  {
+   "name": "Pentax 67 Macro 135mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 135,
+   "maxAperture": 4
+  },
+  {
+   "name": "Pentax 67 165mm f/2.8",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 165,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Pentax 67 200mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 200,
+   "maxAperture": 4
+  },
+  {
+   "name": "Pentax 67 300mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 300,
+   "maxAperture": 4
+  },
+  {
+   "name": "Pentax 67 400mm f/4",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 400,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon CF 40mm f/4 FLE",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 40,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon CF 50mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon CB 60mm f/3.5",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 60,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Hasselblad Planar CB 80mm f/2.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Hasselblad Planar CF 80mm f/2.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Hasselblad Planar CF 100mm f/3.5",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 100,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Hasselblad Makro-Planar CF 120mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar CF 150mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar CB 160mm f/4.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 160,
+   "maxAperture": 4.8
+  },
+  {
+   "name": "Hasselblad Sonnar CF 250mm f/5.6",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 47mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 47,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 65mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 65,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 72mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 72,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 90mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 90mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 8
+  },
+  {
+   "name": "Schneider Super-Angulon 121mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 121,
+   "maxAperture": 8
+  },
+  {
+   "name": "Schneider Apo-Symmar 135mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Symmar-S 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Symmar-S 240mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar 240mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Xenar 150mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider G-Claron 240mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 9
+  },
+  {
+   "name": "Rodenstock Grandagon-N 75mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 75,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Rodenstock Grandagon-N 90mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Rodenstock Grandagon-N 90mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Sironar-N 135mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-N 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-S 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-N 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-N 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-SW 90mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 8
+  },
+  {
+   "name": "Nikon Nikkor-W 135mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-W 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-W 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-M 300mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 9
+  },
+  {
+   "name": "Nikon Nikkor-T 360mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 360,
+   "maxAperture": 8
+  },
+  {
+   "name": "Fujinon SWD 90mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 125mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 125,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 250mm f/6.3",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 250,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Fujinon C 300mm f/8.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 8.5
+  },
+  {
+   "name": "Fujinon C 450mm f/12.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 450,
+   "maxAperture": 12.5
+  },
+  {
+   "name": "Kodak Ektar 203mm f/7.7",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 203,
+   "maxAperture": 7.7
+  },
+  {
+   "name": "Leica Summilux-M 28mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Elmarit-M 21mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Super-Elmar-M 21mm f/3.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 3.4
+  },
+  {
+   "name": "Leica Elmarit-M 24mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summilux-M 21mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Summaron-M 28mm f/5.6",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Leica Summaron 35mm f/3.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Leica Summaron 35mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Elmar-M 50mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron 50mm f/2 (Rigid)",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summitar 50mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Noctilux-M 50mm f/1.0",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.0
+  },
+  {
+   "name": "Leica Noctilux 50mm f/1.2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Leica APO-Summicron-M 50mm f/2 ASPH",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica APO-Summicron-M 90mm f/2 ASPH",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summilux-M 75mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 75,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Elmar-C 90mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 4
+  },
+  {
+   "name": "Leica Summicron-C 40mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Tri-Elmar-M 28-35-50mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 4
+  },
+  {
+   "name": "Voigtländer Ultra Wide-Heliar 12mm f/5.6",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 12,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Voigtländer Super Wide-Heliar 15mm f/4.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 15,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Voigtländer Color-Skopar 28mm f/3.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Voigtländer Ultron 28mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2
+  },
+  {
+   "name": "Voigtländer Nokton 50mm f/1.2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Voigtländer APO-Lanthar 50mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Voigtländer Color-Skopar 35mm f/2.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.5
+  },
+  {
+   "name": "Zeiss Biogon ZM 25mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 25,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zeiss Biogon ZM 28mm f/2.8",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zeiss Distagon ZM 35mm f/1.4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Zeiss C Sonnar ZM 50mm f/1.5",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.5
+  },
+  {
+   "name": "Minolta M-Rokkor 40mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2
+  },
+  {
+   "name": "Minolta M-Rokkor 90mm f/4",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 4
+  },
+  {
+   "name": "7Artisans 35mm f/2",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "TTArtisan 50mm f/1.4 ASPH",
+   "system": "leicaM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Elmar 50mm f/3.5",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Leica Summaron 35mm f/3.5 (LTM)",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Canon 50mm f/1.4 (LTM)",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Canon 35mm f/2 (LTM)",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Jupiter-8 50mm f/2",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Jupiter-3 50mm f/1.5",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.5
+  },
+  {
+   "name": "Jupiter-12 35mm f/2.8",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Jupiter-9 85mm f/2",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2
+  },
+  {
+   "name": "Industar-61 L/D 55mm f/2.8",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 55,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Industar-26M 50mm f/2.8",
+   "system": "leicaThread",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron-R 50mm f/2",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Summilux-R 50mm f/1.4",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Elmarit-R 28mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Elmarit-R 35mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron-R 35mm f/2",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Elmarit-R 24mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summicron-R 90mm f/2",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2
+  },
+  {
+   "name": "Leica Elmarit-R 90mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Summilux-R 80mm f/1.4",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 80,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Leica Elmarit-R 135mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica Macro-Elmarit-R 60mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 60,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Leica APO-Macro-Elmarit-R 100mm f/2.8",
+   "system": "leicaR",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 20mm f/2.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 20,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 24mm f/2.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 24mm f/2 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon Nikkor 28mm f/2.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 28mm f/2 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon Nikkor 35mm f/2 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon Nikkor 35mm f/1.4 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Nikon Nikkor 45mm f/2.8 P",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 50mm f/1.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon Nikkor 50mm f/1.4 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Nikon Nikkor 50mm f/1.2 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Nikon Series E 50mm f/1.8",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon Micro-Nikkor 55mm f/2.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 55,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 85mm f/1.4 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Nikon Nikkor 85mm f/2 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon Nikkor 105mm f/2.5 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 105,
+   "maxAperture": 2.5
+  },
+  {
+   "name": "Nikon Nikkor 105mm f/1.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 105,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon Nikkor 135mm f/2.8 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 180mm f/2.8 ED AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 180,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon Nikkor 200mm f/4 AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 200,
+   "maxAperture": 4
+  },
+  {
+   "name": "Nikon AF Nikkor 50mm f/1.8D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon AF Nikkor 50mm f/1.4D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Nikon AF Nikkor 35mm f/2D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon AF Nikkor 28mm f/2.8D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon AF Nikkor 20mm f/2.8D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 20,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon AF Nikkor 85mm f/1.8D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon AF Nikkor 85mm f/1.4D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Nikon AF DC-Nikkor 105mm f/2D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 105,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon AF Nikkor 180mm f/2.8D ED",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 180,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon AF-S Nikkor 50mm f/1.8G",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Nikon AF Nikkor 80-200mm f/2.8D ED",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon AF-S Nikkor 24-70mm f/2.8G ED",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Nikon AF Nikkor 35-70mm f/2.8D",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Voigtländer Ultron 40mm f/2 SL II",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2
+  },
+  {
+   "name": "Nikon Nikkor 58mm f/1.2 Noct AI-S",
+   "system": "nikonF",
+   "format": "135",
+   "focalLengthMm": 58,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Canon FD 50mm f/1.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Canon FD 50mm f/1.4",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Canon FD 50mm f/1.2 L",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Canon FD 28mm f/2.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon FD 24mm f/2.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon FD 35mm f/2",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Canon FD 20mm f/2.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 20,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon FD 85mm f/1.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Canon FD 85mm f/1.2 L",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Canon FD 100mm f/2.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon FD 135mm f/2.8",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon FD 135mm f/3.5",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Canon FD 200mm f/4",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 200,
+   "maxAperture": 4
+  },
+  {
+   "name": "Canon FD Macro 50mm f/3.5",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Canon FD 35-70mm f/4",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 4
+  },
+  {
+   "name": "Canon FD 70-210mm f/4",
+   "system": "canonFD",
+   "format": "135",
+   "focalLengthMm": 70,
+   "maxAperture": 4
+  },
+  {
+   "name": "Canon EF 50mm f/1.8 II",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Canon EF 50mm f/1.8 STM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Canon EF 50mm f/1.4 USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Canon EF 50mm f/1.2L USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Canon EF 35mm f/2",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Canon EF 28mm f/2.8",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon EF 40mm f/2.8 STM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon EF 85mm f/1.8 USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Canon EF 85mm f/1.2L II USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Canon EF 100mm f/2 USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2
+  },
+  {
+   "name": "Canon EF 100mm f/2.8 Macro USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon EF 135mm f/2L USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 2
+  },
+  {
+   "name": "Canon EF 24-70mm f/2.8L USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon EF 70-200mm f/2.8L USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 70,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Canon EF 17-40mm f/4L USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 17,
+   "maxAperture": 4
+  },
+  {
+   "name": "Canon EF 24-105mm f/4L IS USM",
+   "system": "canonEF",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 4
+  },
+  {
+   "name": "SMC Pentax-M 50mm f/1.7",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "SMC Pentax-M 50mm f/1.4",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "SMC Pentax-M 28mm f/2.8",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-M 35mm f/2",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "SMC Pentax-M 85mm f/2",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2
+  },
+  {
+   "name": "SMC Pentax-M 135mm f/3.5",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "SMC Pentax-M 40mm f/2.8",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-A 50mm f/1.7",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "SMC Pentax-A 50mm f/1.4",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "SMC Pentax-K 50mm f/1.2",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "SMC Pentax 50mm f/1.4 (K)",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "SMC Pentax-FA 31mm f/1.8 Limited",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 31,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "SMC Pentax-FA 43mm f/1.9 Limited",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 43,
+   "maxAperture": 1.9
+  },
+  {
+   "name": "SMC Pentax-FA 77mm f/1.8 Limited",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 77,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "SMC Pentax-FA 50mm f/1.4",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "SMC Pentax-A 28mm f/2.8",
+   "system": "pentaxK",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Super-Takumar 50mm f/1.4",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "SMC Takumar 50mm f/1.4",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Super-Takumar 55mm f/1.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 55,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "SMC Takumar 35mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Super-Takumar 28mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "SMC Takumar 105mm f/2.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 105,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Takumar 135mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Helios-44-2 58mm f/2",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 58,
+   "maxAperture": 2
+  },
+  {
+   "name": "Helios-44M-4 58mm f/2",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 58,
+   "maxAperture": 2
+  },
+  {
+   "name": "Carl Zeiss Jena Pancolar 50mm f/1.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Carl Zeiss Jena Flektogon 35mm f/2.4",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.4
+  },
+  {
+   "name": "Carl Zeiss Jena Flektogon 20mm f/2.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 20,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Jena Tessar 50mm f/2.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Jena Sonnar 135mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mir-1B 37mm f/2.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 37,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Jupiter-37A 135mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Industar-50-2 50mm f/3.5",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Meyer-Optik Trioplan 100mm f/2.8",
+   "system": "m42",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Olympus Zuiko 50mm f/1.8",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.8
+  },
+  {
+   "name": "Olympus Zuiko 50mm f/1.4",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Olympus Zuiko 50mm f/1.2",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Olympus Zuiko 28mm f/2.8",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Olympus Zuiko 28mm f/2",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2
+  },
+  {
+   "name": "Olympus Zuiko 24mm f/2.8",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Olympus Zuiko 21mm f/3.5",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Olympus Zuiko 35mm f/2.8",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Olympus Zuiko 35mm f/2",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Olympus Zuiko 40mm f/2",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 40,
+   "maxAperture": 2
+  },
+  {
+   "name": "Olympus Zuiko 85mm f/2",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2
+  },
+  {
+   "name": "Olympus Zuiko 100mm f/2.8",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Olympus Zuiko 135mm f/3.5",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Olympus Zuiko Macro 50mm f/3.5",
+   "system": "olympusOM",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Minolta MD Rokkor 50mm f/1.7",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Minolta MD Rokkor 50mm f/1.4",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Minolta MC Rokkor-PF 58mm f/1.4",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 58,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Minolta MD Rokkor 28mm f/2.8",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Minolta MD Rokkor 35mm f/2.8",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Minolta MD 45mm f/2",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 45,
+   "maxAperture": 2
+  },
+  {
+   "name": "Minolta MD 50mm f/1.7",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Minolta MD Rokkor 85mm f/2",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2
+  },
+  {
+   "name": "Minolta MD Rokkor 135mm f/3.5",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Minolta MD W.Rokkor 24mm f/2.8",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 24,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Minolta MC Rokkor 58mm f/1.2",
+   "system": "minoltaSR",
+   "format": "135",
+   "focalLengthMm": 58,
+   "maxAperture": 1.2
+  },
+  {
+   "name": "Minolta AF 50mm f/1.7",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Minolta AF 50mm f/1.4",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Minolta AF 28mm f/2.8",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Minolta AF 35mm f/2",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Minolta AF 85mm f/1.4 G",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Minolta AF 100mm f/2.8 Macro",
+   "system": "minoltaA",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Planar T* 50mm f/1.4",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Carl Zeiss Planar T* 50mm f/1.7",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Carl Zeiss Tessar T* 45mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Distagon T* 28mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Distagon T* 35mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Distagon T* 25mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 25,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Distagon T* 21mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Planar T* 85mm f/1.4",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Carl Zeiss Sonnar T* 85mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 85,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Planar T* 100mm f/2",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 100,
+   "maxAperture": 2
+  },
+  {
+   "name": "Carl Zeiss Sonnar T* 135mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 135,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Makro-Planar T* 60mm f/2.8",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 60,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Yashica ML 50mm f/1.7",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.7
+  },
+  {
+   "name": "Yashica ML 50mm f/1.4",
+   "system": "contaxCY",
+   "format": "135",
+   "focalLengthMm": 50,
+   "maxAperture": 1.4
+  },
+  {
+   "name": "Contax Hologon T* 16mm f/8",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 16,
+   "maxAperture": 8
+  },
+  {
+   "name": "Contax Biogon T* 21mm f/2.8",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 21,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Contax Biogon T* 28mm f/2.8",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 28,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Contax Planar T* 35mm f/2",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 2
+  },
+  {
+   "name": "Contax Planar T* 45mm f/2",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 45,
+   "maxAperture": 2
+  },
+  {
+   "name": "Contax Sonnar T* 90mm f/2.8",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Contax Vario-Sonnar T* 35-70mm f/3.5-5.6",
+   "system": "contaxG",
+   "format": "135",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Hasselblad XPan 30mm f/5.6",
+   "system": "xpan",
+   "format": "135",
+   "focalLengthMm": 30,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Hasselblad XPan 45mm f/4",
+   "system": "xpan",
+   "format": "135",
+   "focalLengthMm": 45,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad XPan 90mm f/4",
+   "system": "xpan",
+   "format": "135",
+   "focalLengthMm": 90,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon C 50mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon C 60mm f/5.6",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 60,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Hasselblad Planar C 80mm f/2.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Hasselblad Sonnar C 150mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar C 250mm f/5.6",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Hasselblad Distagon CF 50mm f/4 FLE",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon CF 60mm f/3.5",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 60,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Hasselblad Sonnar CF 180mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Tele-Tessar CF 350mm f/5.6",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 350,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Hasselblad Distagon CF 40mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 40,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Distagon CFi 50mm f/4 FLE",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Planar CFE 80mm f/2.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Hasselblad Planar CFi 100mm f/3.5",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 100,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Hasselblad Makro-Planar CFi 120mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar CFi 150mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar CFi 180mm f/4",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4
+  },
+  {
+   "name": "Hasselblad Sonnar CFi 250mm f/5.6",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Hasselblad Distagon FE 50mm f/2.8",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Hasselblad Planar FE 110mm f/2",
+   "system": "hasselbladV",
+   "format": "120",
+   "focalLengthMm": 110,
+   "maxAperture": 2
+  },
+  {
+   "name": "SMC Pentax 67 75mm f/2.8 AL",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax 67 100mm f/4 Macro",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 100,
+   "maxAperture": 4
+  },
+  {
+   "name": "SMC Pentax 67 90mm f/2.8 LS",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax 67 165mm f/4 LS",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 165,
+   "maxAperture": 4
+  },
+  {
+   "name": "SMC Pentax 67 75mm f/4.5 Shift",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "SMC Pentax 67 55-100mm f/4.5",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "SMC Pentax 67 90-180mm f/5.6",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "SMC Pentax 67 500mm f/5.6",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 500,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "SMC Pentax 67 150mm f/2.8",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax 67 120mm f/3.5 Soft",
+   "system": "pentax67",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "SMC Pentax-A 645 35mm f/3.5",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "SMC Pentax-A 645 45mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-A 645 55mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-A 645 75mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-A 645 120mm f/4 Macro",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 4
+  },
+  {
+   "name": "SMC Pentax-A 645 150mm f/3.5",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "SMC Pentax-A 645 200mm f/4",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 200,
+   "maxAperture": 4
+  },
+  {
+   "name": "SMC Pentax-FA 645 45mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-FA 645 75mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-FA 645 150mm f/2.8",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "SMC Pentax-FA 645 45-85mm f/4.5",
+   "system": "pentax645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 50mm f/4.5",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 65mm f/4.5",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 90mm f/3.8",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 3.8
+  },
+  {
+   "name": "Mamiya Sekor C 127mm f/3.8",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 127,
+   "maxAperture": 3.8
+  },
+  {
+   "name": "Mamiya Sekor C 180mm f/4.5",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 250mm f/4.5",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 140mm f/4.5 Macro",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 140,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya KL 65mm f/4 L",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya KL 90mm f/3.5 L",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya KL 127mm f/3.5 L",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 127,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya KL 180mm f/4.5 L",
+   "system": "mamiyaRB",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor Z 50mm f/4.5 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor Z 65mm f/4 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya Sekor Z 90mm f/3.5 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 90,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya Sekor Z 110mm f/2.8 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 110,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya Sekor Z 127mm f/3.8 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 127,
+   "maxAperture": 3.8
+  },
+  {
+   "name": "Mamiya Sekor Z 140mm f/4.5 M/L-A",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 140,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor Z 180mm f/4.5 W-N",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor Z 250mm f/4.5 W",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor Z 37mm f/4.5 Fisheye",
+   "system": "mamiyaRZ",
+   "format": "120",
+   "focalLengthMm": 37,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya Sekor C 35mm f/3.5 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya Sekor C 45mm f/2.8 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya Sekor C 55mm f/2.8 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya Sekor C 80mm f/2.8 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya Sekor C 80mm f/1.9 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 1.9
+  },
+  {
+   "name": "Mamiya Sekor C 110mm f/2.8 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 110,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya Sekor C 150mm f/3.5 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya Sekor C 120mm f/4 Macro",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya Sekor C 210mm f/4 N",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 210,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya AF 80mm f/2.8",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya AF 45mm f/2.8",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya AF 150mm f/3.5",
+   "system": "mamiya645",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya N 43mm f/4.5 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 43,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya N 50mm f/4.5 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya N 65mm f/4 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya N 80mm f/4 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya N 150mm f/4.5 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya N 210mm f/8 L",
+   "system": "mamiya7",
+   "format": "120",
+   "focalLengthMm": 210,
+   "maxAperture": 8
+  },
+  {
+   "name": "Mamiya G 50mm f/4 L",
+   "system": "mamiya6",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Mamiya G 75mm f/3.5 L",
+   "system": "mamiya6",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya G 150mm f/4.5 L",
+   "system": "mamiya6",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya-Sekor 55mm f/4.5 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya-Sekor 65mm f/3.5 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya-Sekor 80mm f/2.8 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Mamiya-Sekor 105mm f/3.5 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 105,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Mamiya-Sekor 135mm f/4.5 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 135,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya-Sekor 180mm f/4.5 Super (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Mamiya-Sekor 250mm f/6.3 (TLR)",
+   "system": "mamiyaTLR",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Zenzanon-PS 40mm f/4",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 40,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PS 50mm f/3.5",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Zenzanon-PS 65mm f/4",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PS 80mm f/2.8",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zenzanon-PS 110mm f/4.5 Macro",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 110,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Zenzanon-PS 150mm f/4",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PS 180mm f/4.5",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Zenzanon-PS 250mm f/5.6",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 250,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Zenzanon-S 80mm f/2.8",
+   "system": "bronicaSQ",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zenzanon-PE 40mm f/4",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 40,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PE 50mm f/2.8",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zenzanon-PE 75mm f/2.8",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zenzanon-MC 75mm f/2.8",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 75,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Zenzanon-PE 150mm f/3.5",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Zenzanon-PE 200mm f/4.5",
+   "system": "bronicaETR",
+   "format": "120",
+   "focalLengthMm": 200,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Zenzanon-PG 50mm f/4.5",
+   "system": "bronicaGS",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Zenzanon-PG 65mm f/4",
+   "system": "bronicaGS",
+   "format": "120",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PG 100mm f/3.5",
+   "system": "bronicaGS",
+   "format": "120",
+   "focalLengthMm": 100,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Zenzanon-PG 150mm f/4",
+   "system": "bronicaGS",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 4
+  },
+  {
+   "name": "Zenzanon-PG 200mm f/4.5",
+   "system": "bronicaGS",
+   "format": "120",
+   "focalLengthMm": 200,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Contax Distagon T* 35mm f/3.5",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 35,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Contax Distagon T* 45mm f/2.8",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Contax Distagon T* 55mm f/3.5",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 55,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Contax Planar T* 80mm f/2",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2
+  },
+  {
+   "name": "Contax Makro-Planar T* 120mm f/4",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 4
+  },
+  {
+   "name": "Contax Sonnar T* 140mm f/2.8",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 140,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Contax Sonnar T* 210mm f/4",
+   "system": "contax645",
+   "format": "120",
+   "focalLengthMm": 210,
+   "maxAperture": 4
+  },
+  {
+   "name": "Carl Zeiss Jena Biometar 80mm f/2.8",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Jena Biometar 120mm f/2.8",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 120,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Carl Zeiss Jena Flektogon 50mm f/4",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 50,
+   "maxAperture": 4
+  },
+  {
+   "name": "Carl Zeiss Jena Sonnar 180mm f/2.8",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 180,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Arsat (Mir-26B) 45mm f/3.5",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 45,
+   "maxAperture": 3.5
+  },
+  {
+   "name": "Volna-3 80mm f/2.8",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 80,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Kaleinar-3B 150mm f/2.8",
+   "system": "pentaconSix",
+   "format": "120",
+   "focalLengthMm": 150,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Schneider Super-Angulon XL 47mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 47,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon XL 58mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 58,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon XL 72mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 72,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon XL 90mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon XL 110mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 110,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 75mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 75,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 165mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 165,
+   "maxAperture": 8
+  },
+  {
+   "name": "Schneider Apo-Symmar L 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar L 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar L 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Symmar-S 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Symmar-S 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Symmar 210mm f/5.6 (convertible)",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar L 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Xenar 210mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider Xenar 135mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider Xenotar 150mm f/2.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 2.8
+  },
+  {
+   "name": "Schneider G-Claron 150mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 9
+  },
+  {
+   "name": "Schneider G-Claron 210mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 9
+  },
+  {
+   "name": "Schneider G-Claron 305mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 305,
+   "maxAperture": 9
+  },
+  {
+   "name": "Schneider Tele-Xenar 360mm f/5.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 360,
+   "maxAperture": 5.5
+  },
+  {
+   "name": "Schneider Makro-Symmar HM 120mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 120,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Angulon 90mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Grandagon-N 65mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 65,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Rodenstock Grandagon-N 115mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 115,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Apo-Grandagon 55mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 55,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Rodenstock Apo-Grandagon 45mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 45,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-N 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-N 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-N 240mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-S 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-S 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-S 135mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-N 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Sironar-N 240mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Ronar 240mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 9
+  },
+  {
+   "name": "Rodenstock Apo-Ronar 300mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 9
+  },
+  {
+   "name": "Rodenstock Geronar 150mm f/6.3",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Rodenstock Geronar 210mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Imagon 200mm f/5.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 200,
+   "maxAperture": 5.8
+  },
+  {
+   "name": "Rodenstock Apo-Macro-Sironar 120mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 120,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Ronar 150mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 9
+  },
+  {
+   "name": "Nikon Nikkor-SW 65mm f/4",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 65,
+   "maxAperture": 4
+  },
+  {
+   "name": "Nikon Nikkor-SW 75mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 75,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Nikon Nikkor-SW 90mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Nikon Nikkor-SW 120mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 120,
+   "maxAperture": 8
+  },
+  {
+   "name": "Nikon Nikkor-W 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-W 240mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-W 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Nikon Nikkor-M 200mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 200,
+   "maxAperture": 8
+  },
+  {
+   "name": "Nikon Nikkor-M 450mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 450,
+   "maxAperture": 9
+  },
+  {
+   "name": "Nikon Nikkor-T ED 270mm f/6.3",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 270,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Nikon Nikkor-T ED 500mm f/11",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 500,
+   "maxAperture": 11
+  },
+  {
+   "name": "Fujinon SW 65mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 65,
+   "maxAperture": 8
+  },
+  {
+   "name": "Fujinon SW 75mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 75,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon SW 90mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 8
+  },
+  {
+   "name": "Fujinon SWD 65mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 65,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon SWD 75mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 75,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 135mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon W 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon CM-W 105mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 105,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon CM-W 125mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 125,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon CM-W 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon CM-W 180mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon CM-W 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon A 180mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 180,
+   "maxAperture": 9
+  },
+  {
+   "name": "Fujinon A 240mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 9
+  },
+  {
+   "name": "Fujinon C 600mm f/11.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 600,
+   "maxAperture": 11.5
+  },
+  {
+   "name": "Fujinon T 400mm f/8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 400,
+   "maxAperture": 8
+  },
+  {
+   "name": "Caltar II-N 90mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 90,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Caltar II-N 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Caltar II-N 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Kodak Commercial Ektar 210mm f/6.3",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Kodak Ektar 127mm f/4.7",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 127,
+   "maxAperture": 4.7
+  },
+  {
+   "name": "Kodak Wide Field Ektar 100mm f/6.3",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 100,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Graflex Optar 135mm f/4.7",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 135,
+   "maxAperture": 4.7
+  },
+  {
+   "name": "Goerz Dagor 240mm f/6.8",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Goerz Red Dot Artar 240mm f/9",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 240,
+   "maxAperture": 9
+  },
+  {
+   "name": "Zeiss Tessar 150mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Voigtländer Heliar 210mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 210,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Cooke PS945 229mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 229,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider Super-Symmar XL 80mm f/4.5",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 80,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider Super-Symmar XL 110mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 110,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Symmar HM 150mm f/5.6",
+   "system": "largeFormat",
+   "format": "4x5",
+   "focalLengthMm": 150,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Super-Angulon 121mm f/8 (8x10)",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 121,
+   "maxAperture": 8
+  },
+  {
+   "name": "Schneider Super-Angulon 165mm f/8 (8x10)",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 165,
+   "maxAperture": 8
+  },
+  {
+   "name": "Schneider Super-Symmar XL 210mm f/5.6",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 210,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Schneider Apo-Symmar L 360mm f/6.8",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Schneider Apo-Symmar 360mm f/6.8",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Schneider Xenar 300mm f/4.5",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Schneider Symmar-S 360mm f/6.8",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-N 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-S 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Rodenstock Apo-Sironar-N 360mm f/6.8",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Rodenstock Grandagon-N 155mm f/4.5",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 155,
+   "maxAperture": 4.5
+  },
+  {
+   "name": "Fujinon CM-W 250mm f/6.3",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 250,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Fujinon CM-W 300mm f/5.6",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 5.6
+  },
+  {
+   "name": "Fujinon A 300mm f/9",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 9
+  },
+  {
+   "name": "Fujinon W 360mm f/6.3",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Fujinon C 450mm f/12.5 (8x10)",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 450,
+   "maxAperture": 12.5
+  },
+  {
+   "name": "Nikon Nikkor-W 360mm f/6.5",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 360,
+   "maxAperture": 6.5
+  },
+  {
+   "name": "Nikon Nikkor-M 300mm f/9 (8x10)",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 300,
+   "maxAperture": 9
+  },
+  {
+   "name": "Kodak Commercial Ektar 12in f/6.3",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 305,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Kodak Commercial Ektar 14in f/6.3",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 355,
+   "maxAperture": 6.3
+  },
+  {
+   "name": "Goerz Dagor 12in f/6.8",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 305,
+   "maxAperture": 6.8
+  },
+  {
+   "name": "Goerz Red Dot Artar 19in f/9",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 480,
+   "maxAperture": 9
+  },
+  {
+   "name": "Zeiss Protar V 18in",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 457,
+   "maxAperture": 18
+  },
+  {
+   "name": "Wollensak Velostigmat 12in f/4.5",
+   "system": "largeFormat",
+   "format": "8x10",
+   "focalLengthMm": 305,
+   "maxAperture": 4.5
+  }
+ ],
+ "accessories": [
+  {
+   "name": "Pentax 67 waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Pentax 67 TTL prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Hasselblad waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad PM5 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad PME45 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad A12 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad A24 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad A16 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Sinar binocular reflex viewer",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Dark cloth",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Focusing loupe",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Cable release",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-758",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-758D",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-858D",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-308X",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-478D",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Pentax Digital Spotmeter",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Digisix 2",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V600",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V850 Pro",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Plustek OpticFilm 8200i",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Hasselblad PM45 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad PM90 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad PME51 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad PME90 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad Magnifying Hood 4x",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad chimney finder (RM2)",
+   "kind": "finder",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Pentax 67 rigid magnifier hood",
+   "kind": "finder",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Pentax 67 non-TTL prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Pentax 67 AE prism finder (67II)",
+   "kind": "finder",
+   "format": "120",
+   "system": "pentax67"
+  },
+  {
+   "name": "Mamiya RB67 waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 CdS prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 magnifying hood",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RZ67 waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 AE prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya 645 AE prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645 waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645 PD prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Bronica SQ waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ AE prism finder S",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ prism finder S",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica ETR waist-level finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica ETR AE-II prism finder",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica ETR prism finder E",
+   "kind": "finder",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Sinar reflex housing",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Sinar monocular focusing hood",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "sinar"
+  },
+  {
+   "name": "Linhof multifocus viewfinder",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "linhof"
+  },
+  {
+   "name": "Toyo reflex viewer",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Horseman binocular reflex viewer",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Chamonix focusing hood",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista reflex viewer",
+   "kind": "finder",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Hasselblad A70 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad A12 6x4.5 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad E12 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Hasselblad Polaroid 100 back",
+   "kind": "back",
+   "format": "120",
+   "system": "hasselbladV"
+  },
+  {
+   "name": "Mamiya RB67 Pro-S 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 Pro-SD 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 6x4.5 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RB67 220 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRB"
+  },
+  {
+   "name": "Mamiya RZ67 Pro II 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 6x4.5 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya RZ67 220 back",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiyaRZ"
+  },
+  {
+   "name": "Mamiya 645 Pro 120 back (HM401)",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Mamiya 645 120 insert",
+   "kind": "back",
+   "format": "120",
+   "system": "mamiya645"
+  },
+  {
+   "name": "Bronica SQ-i 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ 135W panoramic back",
+   "kind": "back",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica SQ-i 220 back",
+   "kind": "back",
+   "format": "120",
+   "system": "bronicaSQ"
+  },
+  {
+   "name": "Bronica ETR-i 120 back",
+   "kind": "back",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Bronica ETR 135N back",
+   "kind": "back",
+   "format": "120",
+   "system": "bronicaETR"
+  },
+  {
+   "name": "Pentax 645 120 insert",
+   "kind": "back",
+   "format": "120",
+   "system": "pentax645"
+  },
+  {
+   "name": "Pentax 645 220 insert",
+   "kind": "back",
+   "format": "120",
+   "system": "pentax645"
+  },
+  {
+   "name": "Horseman 6x9 roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Horseman 6x7 roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex RH-10 roll holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex 23 roll holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Linhof Rapid Rollex 6x9",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Linhof Rapid Rollex 6x7",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Sinar Vario roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Wista 6x9 roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Toyo 6x9 roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Calumet C2 6x9 roll film back",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Fujifilm Quickload holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Kodak Readyload holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Polaroid 545i holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Polaroid 545 Pro holder",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Graflex Grafmatic (6 sheets)",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Fidelity Grafmatic",
+   "kind": "back",
+   "format": "4x5",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Sinar 8x10 reducing back to 4x5",
+   "kind": "back",
+   "format": "8x10",
+   "system": "largeFormat"
+  },
+  {
+   "name": "Sekonic L-398A Studio Deluxe III",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-358",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-308S",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-508",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-608",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-758DR",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sekonic L-208 Twin Mate",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Lunasix 3 (Luna-Pro)",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Luna-Pro SBC",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Starlite 2",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Profisix",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Digisky",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gossen Digipro F2",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Auto Meter IVF",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Auto Meter VF",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Spotmeter F",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Spotmeter M",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Pentax Spotmeter V",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Zone VI Modified Pentax Spotmeter",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Weston Master V",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Kenko KFM-1100",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Reveni Labs Spot Meter",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Lumu Power 2",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Keks EM-01 clip meter",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Doomo Meter D",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "TTArtisan light meter (cold shoe)",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Voigtländer VC Meter II",
+   "kind": "meter",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V550",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V700",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V750 Pro",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V800",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Epson Perfection V370",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Nikon Super Coolscan 5000 ED",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Nikon Super Coolscan 9000 ED",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Nikon Coolscan V ED",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Plustek OpticFilm 8100",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Plustek OpticFilm 8300i",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Plustek OpticFilm 120 Pro",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Pacific Image PrimeFilm XAs",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Hasselblad Flextight X1",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Hasselblad Flextight X5",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Imacon Flextight 343",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Dimage Scan Elite 5400",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Minolta Dimage Scan Multi Pro",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Canon CanoScan 9000F Mark II",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Noritsu HS-1800",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Fujifilm Frontier SP-3000",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Kodak Pakon F135",
+   "kind": "scanner",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Valoi easy35 camera-scanning kit",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Valoi easy120 film holder",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Negative Supply film carrier MK1",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Negative Supply 4x5 carrier",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Essential Film Holder (EFH)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Nikon ES-2 film digitizing adapter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Kaiser slimlite light pad",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "CineStill CS-Lite light source",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Changing bag",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Harrison film changing tent",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Black cat dark cloth (BTZS)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Schneider 4x loupe",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Rodenstock 4x aspheric loupe",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Peak 10x loupe",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Toyo 3.6x loupe",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Kodak 18% gray card",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Lee Filters 100mm holder",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Spirit level (hot shoe)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Lens board (Technika type)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Lens board (Sinar)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Copal 0 shutter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Copal 1 shutter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Copal 3 shutter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Compur 1 shutter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Sinar Copal shutter",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Bag bellows",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Compendium lens hood",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Gitzo tripod",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Manfrotto 055 tripod",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Arca-Swiss Monoball",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Ries tripod",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Film retriever (leader puller)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Paterson tank",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Jobo 2500 tank",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Jobo 3010 Expert drum (4x5)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Stearman SP-445 (4x5 tank)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Mod54 4x5 holder for Paterson",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Yankee Agitank",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  },
+  {
+   "name": "Hangers for 4x5 (stainless)",
+   "kind": "other",
+   "format": "",
+   "system": ""
+  }
+ ],
+ "holderBrands": [
+  "Lisco Regal",
+  "Fidelity Elite",
+  "Toyo",
+  "Riteway",
+  "Graflex",
+  "Chamonix",
+  "Lisco Regal II",
+  "Fidelity Deluxe",
+  "Fidelity Elite 8x10",
+  "Toyo-View",
+  "Linhof",
+  "Sinar",
+  "Graflex Grafmatic",
+  "Kodak",
+  "Wisner",
+  "Ebony",
+  "Chamonix 8x10",
+  "Shen Hao",
+  "Fujifilm Quickload",
+  "Polaroid 545",
+  "Burke & James",
+  "Calumet",
+  "Arca-Swiss"
+ ],
+ "films": [
+  "Kodak Tri-X 320",
+  "Kodak Tri-X 400",
+  "Kodak T-Max 100",
+  "Kodak T-Max 400",
+  "Kodak Ektar 100",
+  "Kodak Portra 160",
+  "Kodak Portra 400",
+  "Kodak Portra 800",
+  "Kodak Gold 200",
+  "Kodak Ektachrome E100",
+  "Ilford HP5 Plus",
+  "Ilford FP4 Plus",
+  "Ilford Delta 100",
+  "Ilford Delta 400",
+  "Ilford Delta 3200",
+  "Ilford Pan F Plus",
+  "Ilford SFX 200",
+  "Fomapan 100",
+  "Fomapan 200",
+  "Fomapan 400",
+  "Fujifilm Acros 100 II",
+  "Fujifilm Velvia 50",
+  "Fujifilm Provia 100F",
+  "CineStill 800T",
+  "CineStill 50D",
+  "Rollei RPX 25",
+  "Rollei Retro 80S",
+  "Adox CHS 100 II",
+  "Kodak T-Max P3200",
+  "Kodak UltraMax 400",
+  "Kodak ColorPlus 200",
+  "Kodak ProImage 100",
+  "Kodak Double-X 5222",
+  "Kodak Vision3 50D 5203",
+  "Kodak Vision3 250D 5207",
+  "Kodak Vision3 200T 5213",
+  "Kodak Vision3 500T 5219",
+  "Kodak Kodacolor 100",
+  "Kodak Kodacolor 200",
+  "Ilford XP2 Super",
+  "Ilford Ortho Plus",
+  "Ilford Pan 100",
+  "Ilford Pan 400",
+  "Kentmere Pan 100",
+  "Kentmere Pan 200",
+  "Kentmere Pan 400",
+  "Harman Phoenix 200",
+  "Harman Phoenix II",
+  "Fujifilm Velvia 100",
+  "Fujifilm 200",
+  "Fujifilm 400",
+  "Fujicolor C200",
+  "Fujicolor Superia X-Tra 400",
+  "Fujicolor Pro 400H",
+  "Fujicolor Pro 160NS",
+  "Fujifilm Neopan 400",
+  "Fomapan 100 Classic",
+  "Fomapan 200 Creative",
+  "Fomapan 400 Action",
+  "Fomapan R100",
+  "Foma Retropan 320 Soft",
+  "Rollei RPX 100",
+  "Rollei RPX 400",
+  "Rollei Retro 400S",
+  "Rollei Superpan 200",
+  "Rollei Infrared 400",
+  "Rollei Ortho 25 Plus",
+  "Rollei Blackbird",
+  "Adox Silvermax 100",
+  "Adox CMS 20 II",
+  "Adox HR-50",
+  "Adox Scala 160",
+  "Adox Color Mission 200",
+  "CineStill 400D",
+  "CineStill BwXX",
+  "Lomography Color Negative 100",
+  "Lomography Color Negative 400",
+  "Lomography Color Negative 800",
+  "Lomography LomoChrome Purple",
+  "Lomography LomoChrome Metropolis",
+  "Lomography Berlin Kino 400",
+  "Lomography Lady Grey 400",
+  "Lomography Earl Grey 100",
+  "Lomography Potsdam Kino 100",
+  "Bergger Pancro 400",
+  "Shanghai GP3 100",
+  "Ferrania P30",
+  "Ferrania Orto",
+  "Washi Film S",
+  "Arista EDU Ultra 100",
+  "Arista EDU Ultra 400",
+  "Ultrafine eXtreme 100",
+  "Ultrafine eXtreme 400",
+  "Polaroid 600",
+  "Polaroid SX-70",
+  "Polaroid i-Type",
+  "Polaroid 8x10 Color"
+ ],
+ "systems": [
+  {
+   "id": "leicaM",
+   "label": "Leica M",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "leicaThread",
+   "label": "Leica M39 screw",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "leicaR",
+   "label": "Leica R",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "nikonF",
+   "label": "Nikon F",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "canonFD",
+   "label": "Canon FD",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "canonEF",
+   "label": "Canon EF",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "pentaxK",
+   "label": "Pentax K",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "m42",
+   "label": "M42 screw",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "olympusOM",
+   "label": "Olympus OM",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "minoltaSR",
+   "label": "Minolta SR/MD",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "minoltaA",
+   "label": "Minolta A (Maxxum)",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "contaxCY",
+   "label": "Contax/Yashica",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "contaxG",
+   "label": "Contax G",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "xpan",
+   "label": "Hasselblad XPan",
+   "formats": [
+    "135"
+   ]
+  },
+  {
+   "id": "hasselbladV",
+   "label": "Hasselblad V",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "pentax67",
+   "label": "Pentax 67",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "pentax645",
+   "label": "Pentax 645",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiyaRB",
+   "label": "Mamiya RB",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiyaRZ",
+   "label": "Mamiya RZ",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiya645",
+   "label": "Mamiya 645",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiya7",
+   "label": "Mamiya 7",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiya6",
+   "label": "Mamiya 6",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "mamiyaTLR",
+   "label": "Mamiya C (TLR)",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "bronicaSQ",
+   "label": "Bronica SQ",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "bronicaETR",
+   "label": "Bronica ETR",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "bronicaGS",
+   "label": "Bronica GS",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "contax645",
+   "label": "Contax 645",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "pentaconSix",
+   "label": "Pentacon Six / Kiev 60",
+   "formats": [
+    "120"
+   ]
+  },
+  {
+   "id": "sinar",
+   "label": "Sinar",
+   "formats": [
+    "4x5",
+    "5x7",
+    "8x10"
+   ]
+  },
+  {
+   "id": "linhof",
+   "label": "Linhof",
+   "formats": [
+    "120",
+    "4x5",
+    "5x7",
+    "8x10"
+   ]
+  },
+  {
+   "id": "largeFormat",
+   "label": "Large format (lens board)",
+   "formats": [
+    "4x5",
+    "5x7",
+    "8x10"
+   ]
+  },
+  {
+   "id": "fixedLens",
+   "label": "Fixed lens",
+   "formats": [
+    "135",
+    "120"
+   ]
+  }
+ ]
+}

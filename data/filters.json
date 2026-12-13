@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-13",
+  "notes": "Factors are exposure multipliers (2 = +1 stop). B&W values from Kodak F-4017 (Tri-X 320); used as defaults for all B&W films until a film-specific value is entered. Color conversion values from Kodak E-4050/E-4051 speed ratings.",
+  "filters": [
+    { "id": "wratten-8",  "name": "No. 8 Yellow",          "use": "bw",    "daylightFactor": 2,   "tungstenFactor": 1.5, "source": "Kodak F-4017" },
+    { "id": "wratten-11", "name": "No. 11 Yellow-green",   "use": "bw",    "daylightFactor": 4,   "tungstenFactor": 4,   "source": "Kodak F-4017" },
+    { "id": "wratten-15", "name": "No. 15 Deep yellow",    "use": "bw",    "daylightFactor": 2.5, "tungstenFactor": 2,   "source": "Kodak F-4017" },
+    { "id": "wratten-25", "name": "No. 25 Red",            "use": "bw",    "daylightFactor": 8,   "tungstenFactor": 5,   "source": "Kodak F-4017" },
+    { "id": "wratten-29", "name": "No. 29 Deep red",       "use": "bw",    "daylightFactor": 16,  "tungstenFactor": 10,  "source": "Kodak F-4017" },
+    { "id": "wratten-47", "name": "No. 47 Blue",           "use": "bw",    "daylightFactor": 6,   "tungstenFactor": 10,  "source": "Kodak F-4017" },
+    { "id": "wratten-58", "name": "No. 58 Green",          "use": "bw",    "daylightFactor": 8,   "tungstenFactor": 8,   "source": "Kodak F-4017" },
+    { "id": "polarizer",  "name": "Polarizer",             "use": "any",   "daylightFactor": 2.5, "tungstenFactor": 2.5, "source": "Kodak F-4017" },
+    { "id": "wratten-80a","name": "80A (3200 K → daylight)","use": "color","daylightFactor": null,"tungstenFactor": 4,   "source": "Kodak E-4050/E-4051 (ISO 400→100, 160→40)" },
+    { "id": "wratten-80b","name": "80B (3400 K → daylight)","use": "color","daylightFactor": null,"tungstenFactor": 3.2, "source": "Kodak E-4050 (ISO 400→125)" },
+    { "id": "nd-0.3",    "name": "ND 0.3 (1 stop)",        "use": "any",   "daylightFactor": 2, "tungstenFactor": 2, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-0.6",    "name": "ND 0.6 (2 stops)",       "use": "any",   "daylightFactor": 4, "tungstenFactor": 4, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-0.9",    "name": "ND 0.9 (3 stops)",       "use": "any",   "daylightFactor": 8, "tungstenFactor": 8, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-1.2",    "name": "ND 1.2 (4 stops)",       "use": "any",   "daylightFactor": 16, "tungstenFactor": 16, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-1.5",    "name": "ND 1.5 (5 stops)",       "use": "any",   "daylightFactor": 32, "tungstenFactor": 32, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-1.8",    "name": "ND 1.8 (6 stops)",       "use": "any",   "daylightFactor": 64, "tungstenFactor": 64, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-2.1",    "name": "ND 2.1 (7 stops)",       "use": "any",   "daylightFactor": 128, "tungstenFactor": 128, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-2.4",    "name": "ND 2.4 (8 stops)",       "use": "any",   "daylightFactor": 256, "tungstenFactor": 256, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-2.7",    "name": "ND 2.7 (9 stops)",       "use": "any",   "daylightFactor": 512, "tungstenFactor": 512, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-3.0",    "name": "ND 3.0 (10 stops)",      "use": "any",   "daylightFactor": 1000, "tungstenFactor": 1000, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-3.6",    "name": "ND 3.6 (12 stops)",      "use": "any",   "daylightFactor": 4000, "tungstenFactor": 4000, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" },
+    { "id": "nd-4.5",    "name": "ND 4.5 (15 stops)",      "use": "any",   "daylightFactor": 32000, "tungstenFactor": 32000, "source": "Optical density: factor = 10^density, rounded to the marketed ND value" }
+  ]
+}
